@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Fintype.Basic
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Tactic.FinCases
 
 structure GapDatum where
   p : ℕ

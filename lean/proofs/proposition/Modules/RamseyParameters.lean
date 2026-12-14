@@ -1,10 +1,18 @@
-import Mathlib
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.NumberTheory.Real.Irrational
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Finset.Sort
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
 
 noncomputable def ramseyResidue (p x : ℝ) : ℝ := x - (⌊x/p⌋ : ℝ) * p
 
 noncomputable def ramseyCircleGap (p : ℝ) (m : ℕ) (u β : ℝ) : ℝ := by
   classical
-  let xs := ((Finset.range m).image fun k =>
+  let xs := ((Finset.range m).image fun k : ℕ =>
     ramseyResidue p (-u*(k : ℝ)^2-β*k)).sort (· ≤ ·)
   let adjacent := (xs.zip xs.tail).map (fun pair => pair.2-pair.1)
   exact (adjacent ++ [p + xs.headD 0 - xs.getLastD 0]).foldl max 0
