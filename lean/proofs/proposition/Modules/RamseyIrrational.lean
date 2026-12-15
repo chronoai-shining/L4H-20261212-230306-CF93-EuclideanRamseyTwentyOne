@@ -1,4 +1,8 @@
 import RamseyParameters
+import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
+import Mathlib.Topology.Algebra.Group.SubmonoidClosure
+
+
 
 -- Adapted from the Lean proof by jason-aelf. CC BY 4.0.
 -- https://github.com/lean4human/L4H-20261212-230306-CF9B-EuclideanRamseyIrrationalSpacings/pull/2

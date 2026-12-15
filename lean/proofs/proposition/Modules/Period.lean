@@ -39,23 +39,8 @@ private theorem circleGap_period_shift {p : ℝ} (hp : p ≠ 0) (m : ℕ) (u b :
             ((k : ℝ) ^ 2 - (k : ℝ)) * (p / 2) := by ring
         _ = _ := by rw [hz]; ring
     rw [harg, residue_add_int_mul hp]
-  classical
-  let indices : Finset ℝ := do
-    let k ← Finset.range m
-    pure (k : ℝ)
-  have himage :
-      indices.image (fun k => ramseyResidue p (-(u + p / 2) * k ^ 2 - b * k)) =
-      indices.image (fun k => ramseyResidue p (-u * k ^ 2 - (b + p / 2) * k)) := by
-    apply Finset.image_congr
-    intro x hx
-    change x ∈ (Finset.range m).sup (fun k => ({(k : ℝ)} : Finset ℝ)) at hx
-    rw [Finset.sup_eq_biUnion] at hx
-    obtain ⟨k, _, hk⟩ := Finset.mem_biUnion.mp hx
-    rw [Finset.mem_singleton.mp hk]
-    exact congrFun hfun k
   unfold ramseyCircleGap
-  change _ = _
-  simp only [← show indices = (do let k ← Finset.range m; pure (k : ℝ)) from rfl, himage]
+  rw [hfun]
 
 theorem ramseyMaxGap_period {p : ℝ} (hp : p ≠ 0) (m : ℕ) (u : ℝ) :
     ramseyMaxGap p m (u + p / 2) = ramseyMaxGap p m u := by

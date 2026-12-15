@@ -3,7 +3,7 @@ import CircularGap
 
 noncomputable def ramseyPoints (p : ℝ) (m : ℕ) (u b : ℝ) : List ℝ := by
   classical
-  exact ((Finset.range m).image fun k =>
+  exact ((Finset.range m).image fun k : ℕ =>
     ramseyResidue p (-u * (k : ℝ)^2 - b*k)).sort (· ≤ ·)
 
 theorem ramseyPoints_ordered (p : ℝ) (m : ℕ) (u b : ℝ) :
@@ -18,17 +18,8 @@ theorem ramseyPoints_mem (p : ℝ) (m : ℕ) (u b r : ℝ) :
   classical
   unfold ramseyPoints
   rw [Finset.mem_sort, Finset.mem_image]
-  constructor
-  · rintro ⟨x, hx, rfl⟩
-    change x ∈ (Finset.range m).sup (fun k => ({(k : ℝ)} : Finset ℝ)) at hx
-    rw [Finset.sup_eq_biUnion] at hx
-    obtain ⟨k, hk, hkx⟩ := Finset.mem_biUnion.mp hx
-    exact ⟨k, Finset.mem_range.mp hk, by rw [Finset.mem_singleton.mp hkx]⟩
-  · rintro ⟨k, hk, rfl⟩
-    refine ⟨(k : ℝ), ?_, rfl⟩
-    change (k : ℝ) ∈ (Finset.range m).sup (fun k => ({(k : ℝ)} : Finset ℝ))
-    rw [Finset.sup_eq_biUnion]
-    exact Finset.mem_biUnion.mpr ⟨k, Finset.mem_range.mpr hk, by simp⟩
+  exact ⟨fun ⟨k, hk, h⟩ => ⟨k, Finset.mem_range.mp hk, h.symm⟩,
+    fun ⟨k, hk, h⟩ => ⟨k, Finset.mem_range.mpr hk, h.symm⟩⟩
 
 theorem ramseyResidue_in_range {p : ℝ} (hp : 0 < p) (x : ℝ) :
     ramseyResidue p x ∈ Set.Ico 0 p := by
