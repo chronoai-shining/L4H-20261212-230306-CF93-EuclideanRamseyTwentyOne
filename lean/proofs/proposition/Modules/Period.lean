@@ -1,4 +1,5 @@
 import RamseyParameters
+import GapStability
 
 private theorem residue_add_int_mul {p : ℝ} (hp : p ≠ 0) (x : ℝ) (z : ℤ) :
     ramseyResidue p (x + (z : ℝ) * p) = ramseyResidue p x := by

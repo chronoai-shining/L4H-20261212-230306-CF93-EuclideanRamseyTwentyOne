@@ -1,4 +1,5 @@
 import Attainment
+import Period
 
 open scoped InnerProductSpace
 

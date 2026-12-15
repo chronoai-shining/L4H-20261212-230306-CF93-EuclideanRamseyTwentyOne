@@ -1,4 +1,5 @@
 import RamseyParameters
+import RamseyColoring
 
 -- Adapted from the Lean proof by jason-aelf. CC BY 4.0.
 -- https://github.com/lean4human/L4H-20261212-230306-CF9A-EuclideanRamseyRationalSpacings/pull/2

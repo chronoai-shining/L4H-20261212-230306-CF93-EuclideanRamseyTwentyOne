@@ -1,4 +1,5 @@
 import RamseyParameters
+import Gap21Table
 
 private theorem quadratic_shift_span (m k : ℕ) (hk : k < m) :
     0 ≤ (k : ℝ) * ((m - 1 : ℕ) - (k : ℝ)) ∧

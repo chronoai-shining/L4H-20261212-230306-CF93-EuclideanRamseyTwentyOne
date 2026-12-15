@@ -2,6 +2,7 @@ import Mathlib.Data.Rat.Floor
 import Mathlib.Data.Fintype.Basic
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Tactic.FinCases
+import Gap21Row23
 
 structure GapDatum where
   p : ℕ
