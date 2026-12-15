@@ -1,27 +1,8 @@
 import Attainment
+import GapChainCheck
 
 -- The affine-chain argument adapts ElonSG's Lean4Human contribution, CC BY 4.0.
 -- https://github.com/lean4human/L4H-20261212-230306-CFA3-EuclideanRamseyExceptionalThreeQuarters/pull/2
-
-abbrev GapLift := ℕ × ℤ
-
-def liftValue {K : Type*} [Ring K] (p u beta : K) (point : GapLift) : K :=
-  -u * (point.1 : K)^2 - beta * (point.1 : K) + (point.2 : K)*p
-
-def validGapChain (p u bound beta : ℚ) (m : ℕ) (first : GapLift) : List GapLift → Prop
-  | [] => first = (0, 1)
-  | next :: rest => next.1 < m ∧
-      liftValue p u beta next - liftValue p u beta first ≤ bound ∧
-      validGapChain p u bound beta m next rest
-
-instance (p u bound beta : ℚ) (m : ℕ) (first : GapLift) (chain : List GapLift) :
-    Decidable (validGapChain p u bound beta m first chain) := by
-  induction chain generalizing first with
-  | nil => simpa only [validGapChain] using (inferInstance : Decidable (first = (0, 1)))
-  | cons next rest inductionHypothesis =>
-      haveI := inductionHypothesis next
-      unfold validGapChain
-      infer_instance
 
 private theorem linear_step {p u bound lo hi : ℚ} {beta : ℝ} {first next : GapLift}
     (hlo : (lo : ℝ) ≤ beta) (hhi : beta ≤ (hi : ℝ))

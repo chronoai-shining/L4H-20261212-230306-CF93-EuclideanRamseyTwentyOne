@@ -1,570 +1,458 @@
 import AffineGapCover
-import Gap21Row04
+import Gap21Chain07
+import Gap21Row06
 
 private theorem interval_0 : gapBoundOnBeta 53 (1/2) (192/17) 21 0 (163/306) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,1), (14,2), (20,4), (9,1), (17,3), (8,1), (13,2), (7,1), (16,3), (19,4), (12,2), (6,1), (5,1), (4,1), (11,2), (15,3), (3,1), (18,4), (2,1), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_0
+    Gap21Chain07.valid_0.1 Gap21Chain07.valid_0.2
 
 private theorem interval_1 : gapBoundOnBeta 53 (1/2) (192/17) 21 (163/306) (277/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(14,2), (20,4), (17,3), (9,1), (13,2), (8,1), (19,4), (16,3), (7,1), (12,2), (6,1), (5,1), (15,3), (11,2), (18,4), (4,1), (3,1), (2,1), (10,2), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_1
+    Gap21Chain07.valid_1.1 Gap21Chain07.valid_1.2
 
 private theorem interval_2 : gapBoundOnBeta 53 (1/2) (192/17) 21 (277/238) (63/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(9,1), (13,2), (19,4), (8,1), (16,3), (12,2), (7,1), (6,1), (15,3), (18,4), (11,2), (5,1), (4,1), (20,5), (10,2), (14,3), (3,1), (17,4), (2,1), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_2
+    Gap21Chain07.valid_2.1 Gap21Chain07.valid_2.2
 
 private theorem interval_3 : gapBoundOnBeta 53 (1/2) (192/17) 21 (63/34) (1217/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,3), (8,1), (12,2), (7,1), (18,4), (15,3), (6,1), (11,2), (20,5), (5,1), (14,3), (17,4), (10,2), (4,1), (3,1), (2,1), (9,2), (19,5), (13,3), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_3
+    Gap21Chain07.valid_3.1 Gap21Chain07.valid_3.2
 
 private theorem interval_4 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1217/510) (201/68) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,1), (12,2), (18,4), (15,3), (7,1), (20,5), (11,2), (6,1), (17,4), (14,3), (5,1), (10,2), (4,1), (19,5), (3,1), (13,3), (9,2), (16,4), (2,1), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_4
+    Gap21Chain07.valid_4.1 Gap21Chain07.valid_4.2
 
 private theorem interval_5 : gapBoundOnBeta 53 (1/2) (192/17) 21 (201/68) (1727/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,3), (20,5), (7,1), (11,2), (17,4), (6,1), (14,3), (5,1), (10,2), (19,5), (4,1), (13,3), (16,4), (9,2), (3,1), (2,1), (1,1), (18,5), (8,2), (12,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_5
+    Gap21Chain07.valid_5.1 Gap21Chain07.valid_5.2
 
 private theorem interval_6 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1727/510) (1297/340) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,1), (11,2), (17,4), (14,3), (6,1), (19,5), (10,2), (5,1), (16,4), (13,3), (4,1), (9,2), (3,1), (18,5), (2,1), (12,3), (8,2), (15,4), (1,1), (20,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_6
+    Gap21Chain07.valid_6.1 Gap21Chain07.valid_6.2
 
 private theorem interval_7 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1297/340) (2237/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,1), (17,4), (11,2), (14,3), (19,5), (6,1), (10,2), (5,1), (16,4), (13,3), (4,1), (9,2), (18,5), (3,1), (12,3), (20,6), (15,4), (2,1), (8,2), (1,1), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_7
+    Gap21Chain07.valid_7.1 Gap21Chain07.valid_7.2
 
 private theorem interval_8 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2237/510) (159/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,5), (6,1), (10,2), (16,4), (13,3), (5,1), (18,5), (9,2), (4,1), (20,6), (15,4), (12,3), (3,1), (8,2), (2,1), (17,5), (1,1), (11,3), (7,2), (14,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_8
+    Gap21Chain07.valid_8.1 Gap21Chain07.valid_8.2
 
 private theorem interval_9 : gapBoundOnBeta 53 (1/2) (192/17) 21 (159/34) (1433/272) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,1), (16,4), (10,2), (13,3), (5,1), (18,5), (9,2), (20,6), (4,1), (15,4), (12,3), (3,1), (8,2), (17,5), (2,1), (11,3), (1,1), (14,4), (19,6), (7,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_9
+    Gap21Chain07.valid_9.1 Gap21Chain07.valid_9.2
 
 private theorem interval_10 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1433/272) (3019/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,2), (6,1), (13,3), (18,5), (20,6), (5,1), (9,2), (15,4), (12,3), (4,1), (17,5), (8,2), (3,1), (19,6), (14,4), (2,1), (11,3), (7,2), (1,1), (16,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_10
+    Gap21Chain07.valid_10.1 Gap21Chain07.valid_10.2
 
 private theorem interval_11 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3019/510) (3257/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,4), (5,1), (9,2), (12,3), (17,5), (4,1), (19,6), (8,2), (3,1), (14,4), (11,3), (2,1), (7,2), (16,5), (1,1), (18,6), (10,3), (13,4), (6,2), (20,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_11
+    Gap21Chain07.valid_11.1 Gap21Chain07.valid_11.2
 
 private theorem interval_12 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3257/510) (3529/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,4), (9,2), (5,1), (12,3), (17,5), (19,6), (4,1), (8,2), (14,4), (11,3), (3,1), (16,5), (7,2), (2,1), (18,6), (20,7), (13,4), (10,3), (1,1), (6,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_12
+    Gap21Chain07.valid_12.1 Gap21Chain07.valid_12.2
 
 private theorem interval_13 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3529/510) (1183/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,5), (9,2), (12,3), (5,1), (19,6), (14,4), (4,1), (8,2), (11,3), (16,5), (3,1), (18,6), (20,7), (7,2), (2,1), (13,4), (10,3), (1,1), (6,2), (15,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_13
+    Gap21Chain07.valid_13.1 Gap21Chain07.valid_13.2
 
 private theorem interval_14 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1183/170) (3767/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,5), (9,2), (12,3), (19,6), (5,1), (14,4), (4,1), (8,2), (11,3), (16,5), (3,1), (18,6), (20,7), (7,2), (13,4), (2,1), (10,3), (1,1), (6,2), (15,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_14
+    Gap21Chain07.valid_14.1 Gap21Chain07.valid_14.2
 
 private theorem interval_15 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3767/510) (4549/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,1), (14,4), (8,2), (4,1), (11,3), (16,5), (18,6), (20,7), (3,1), (7,2), (13,4), (10,3), (2,1), (15,5), (6,2), (1,1), (17,6), (19,7), (12,4), (9,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_15
+    Gap21Chain07.valid_15.1 Gap21Chain07.valid_15.2
 
 private theorem interval_16 : gapBoundOnBeta 53 (1/2) (192/17) 21 (4549/578) (4039/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,1), (14,4), (8,2), (16,5), (11,3), (4,1), (20,7), (18,6), (3,1), (13,4), (7,2), (10,3), (15,5), (2,1), (17,6), (6,2), (19,7), (1,1), (12,4), (9,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_16
+    Gap21Chain07.valid_16.1 Gap21Chain07.valid_16.2
 
 private theorem interval_17 : gapBoundOnBeta 53 (1/2) (192/17) 21 (4039/510) (1353/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,1), (14,4), (16,5), (8,2), (11,3), (20,7), (4,1), (18,6), (13,4), (3,1), (7,2), (10,3), (15,5), (2,1), (17,6), (19,7), (6,2), (1,1), (12,4), (9,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_17
+    Gap21Chain07.valid_17.1 Gap21Chain07.valid_17.2
 
 private theorem interval_18 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1353/170) (2611/306) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,1), (14,4), (16,5), (8,2), (11,3), (20,7), (18,6), (4,1), (13,4), (3,1), (7,2), (10,3), (15,5), (2,1), (17,6), (19,7), (6,2), (12,4), (1,1), (9,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_18
+    Gap21Chain07.valid_18.1 Gap21Chain07.valid_18.2
 
 private theorem interval_19 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2611/306) (4549/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(20,7), (16,5), (18,6), (11,3), (8,2), (4,1), (13,4), (7,2), (3,1), (10,3), (15,5), (19,7), (17,6), (2,1), (6,2), (12,4), (9,3), (1,1), (14,5), (5,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_19
+    Gap21Chain07.valid_19.1 Gap21Chain07.valid_19.2
 
 private theorem interval_20 : gapBoundOnBeta 53 (1/2) (192/17) 21 (4549/510) (1523/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,3), (8,2), (4,1), (13,4), (15,5), (7,2), (10,3), (19,7), (3,1), (17,6), (12,4), (2,1), (6,2), (9,3), (14,5), (1,1), (20,8), (16,6), (18,7), (5,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_20
+    Gap21Chain07.valid_20.1 Gap21Chain07.valid_20.2
 
 private theorem interval_21 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1523/170) (329/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,2), (4,1), (13,4), (15,5), (7,2), (10,3), (19,7), (17,6), (3,1), (12,4), (2,1), (6,2), (9,3), (14,5), (1,1), (20,8), (16,6), (18,7), (5,2), (11,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_21
+    Gap21Chain07.valid_21.1 Gap21Chain07.valid_21.2
 
 private theorem interval_22 : gapBoundOnBeta 53 (1/2) (192/17) 21 (329/34) (5059/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,4), (4,1), (19,7), (15,5), (17,6), (10,3), (7,2), (3,1), (12,4), (6,2), (20,8), (9,3), (14,5), (2,1), (18,7), (16,6), (1,1), (11,4), (5,2), (8,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_22
+    Gap21Chain07.valid_22.1 Gap21Chain07.valid_22.2
 
 private theorem interval_23 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5059/510) (1693/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,7), (15,5), (17,6), (4,1), (10,3), (7,2), (3,1), (12,4), (20,8), (14,5), (6,2), (9,3), (18,7), (2,1), (16,6), (11,4), (1,1), (5,2), (8,3), (13,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_23
+    Gap21Chain07.valid_23.1 Gap21Chain07.valid_23.2
 
 private theorem interval_24 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1693/170) (363/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,7), (15,5), (17,6), (4,1), (10,3), (7,2), (3,1), (12,4), (20,8), (14,5), (6,2), (9,3), (18,7), (16,6), (2,1), (11,4), (1,1), (5,2), (8,3), (13,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_24
+    Gap21Chain07.valid_24.1 Gap21Chain07.valid_24.2
 
 private theorem interval_25 : gapBoundOnBeta 53 (1/2) (192/17) 21 (363/34) (5569/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,3), (4,1), (7,2), (20,8), (12,4), (3,1), (18,7), (14,5), (16,6), (9,3), (6,2), (2,1), (11,4), (5,2), (19,8), (8,3), (13,5), (1,1), (17,7), (15,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_25
+    Gap21Chain07.valid_25.1 Gap21Chain07.valid_25.2
 
 private theorem interval_26 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5569/510) (1863/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,1), (7,2), (20,8), (12,4), (18,7), (14,5), (16,6), (3,1), (9,3), (6,2), (2,1), (11,4), (19,8), (13,5), (5,2), (8,3), (17,7), (1,1), (15,6), (10,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_26
+    Gap21Chain07.valid_26.1 Gap21Chain07.valid_26.2
 
 private theorem interval_27 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1863/170) (399/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,1), (7,2), (20,8), (12,4), (18,7), (14,5), (16,6), (3,1), (9,3), (6,2), (2,1), (11,4), (19,8), (13,5), (5,2), (8,3), (17,7), (15,6), (1,1), (10,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_27
+    Gap21Chain07.valid_27.1 Gap21Chain07.valid_27.2
 
 private theorem interval_28 : gapBoundOnBeta 53 (1/2) (192/17) 21 (399/34) (2033/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,6), (14,5), (9,3), (3,1), (6,2), (19,8), (11,4), (17,7), (2,1), (13,5), (15,6), (8,3), (5,2), (1,1), (20,9), (10,4), (18,8), (4,2), (12,5), (7,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_28
+    Gap21Chain07.valid_28.1 Gap21Chain07.valid_28.2
 
 private theorem interval_29 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2033/170) (8017/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(9,3), (3,1), (6,2), (19,8), (11,4), (17,7), (13,5), (15,6), (2,1), (8,3), (5,2), (20,9), (1,1), (10,4), (18,8), (12,5), (4,2), (7,3), (16,7), (14,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_29
+    Gap21Chain07.valid_29.1 Gap21Chain07.valid_29.2
 
 private theorem interval_30 : gapBoundOnBeta 53 (1/2) (192/17) 21 (8017/646) (5637/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(9,3), (19,8), (3,1), (6,2), (11,4), (17,7), (13,5), (15,6), (2,1), (8,3), (20,9), (5,2), (10,4), (18,8), (1,1), (12,5), (16,7), (14,6), (7,3), (4,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_30
+    Gap21Chain07.valid_30.1 Gap21Chain07.valid_30.2
 
 private theorem interval_31 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5637/442) (457/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,8), (9,3), (17,7), (3,1), (11,4), (6,2), (15,6), (13,5), (20,9), (8,3), (2,1), (5,2), (18,8), (10,4), (16,7), (1,1), (12,5), (14,6), (7,3), (4,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_31
+    Gap21Chain07.valid_31.1 Gap21Chain07.valid_31.2
 
 private theorem interval_32 : gapBoundOnBeta 53 (1/2) (192/17) 21 (457/34) (6079/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,4), (15,6), (13,5), (6,2), (20,9), (3,1), (8,3), (18,8), (2,1), (5,2), (10,4), (16,7), (12,5), (14,6), (1,1), (7,3), (19,9), (4,2), (9,4), (17,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_32
+    Gap21Chain07.valid_32.1 Gap21Chain07.valid_32.2
 
 private theorem interval_33 : gapBoundOnBeta 53 (1/2) (192/17) 21 (6079/442) (3405/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,4), (13,5), (20,9), (6,2), (3,1), (18,8), (8,3), (16,7), (2,1), (10,4), (5,2), (14,6), (12,5), (19,9), (7,3), (1,1), (4,2), (17,8), (9,4), (15,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_33
+    Gap21Chain07.valid_33.1 Gap21Chain07.valid_33.2
 
 private theorem interval_34 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3405/238) (491/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,2), (18,8), (3,1), (8,3), (16,7), (10,4), (14,6), (12,5), (5,2), (2,1), (19,9), (7,3), (17,8), (1,1), (4,2), (9,4), (20,10), (15,7), (11,5), (13,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_34
+    Gap21Chain07.valid_34.1 Gap21Chain07.valid_34.2
 
 private theorem interval_35 : gapBoundOnBeta 53 (1/2) (192/17) 21 (491/34) (6521/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,2), (18,8), (3,1), (8,3), (16,7), (10,4), (14,6), (12,5), (5,2), (19,9), (2,1), (7,3), (17,8), (1,1), (4,2), (20,10), (9,4), (15,7), (11,5), (13,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_35
+    Gap21Chain07.valid_35.1 Gap21Chain07.valid_35.2
 
 private theorem interval_36 : gapBoundOnBeta 53 (1/2) (192/17) 21 (6521/442) (3643/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,1), (16,7), (8,3), (14,6), (10,4), (12,5), (19,9), (5,2), (2,1), (17,8), (7,3), (20,10), (15,7), (1,1), (9,4), (4,2), (13,6), (11,5), (18,9), (6,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_36
+    Gap21Chain07.valid_36.1 Gap21Chain07.valid_36.2
 
 private theorem interval_37 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3643/238) (525/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,1), (8,3), (19,9), (14,6), (10,4), (12,5), (5,2), (17,8), (2,1), (20,10), (7,3), (15,7), (9,4), (13,6), (11,5), (4,2), (1,1), (18,9), (6,3), (16,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_37
+    Gap21Chain07.valid_37.1 Gap21Chain07.valid_37.2
 
 private theorem interval_38 : gapBoundOnBeta 53 (1/2) (192/17) 21 (525/34) (3767/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,1), (19,9), (8,3), (14,6), (10,4), (12,5), (5,2), (17,8), (2,1), (20,10), (7,3), (15,7), (9,4), (13,6), (11,5), (4,2), (18,9), (1,1), (6,3), (16,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_38
+    Gap21Chain07.valid_38.1 Gap21Chain07.valid_38.2
 
 private theorem interval_39 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3767/238) (1685/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,3), (3,1), (12,5), (10,4), (17,8), (20,10), (5,2), (2,1), (15,7), (7,3), (13,6), (9,4), (18,9), (11,5), (4,2), (1,1), (16,8), (6,3), (19,10), (14,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_39
+    Gap21Chain07.valid_39.1 Gap21Chain07.valid_39.2
 
 private theorem interval_40 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1685/102) (2901/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,7), (5,2), (18,9), (2,1), (13,6), (7,3), (11,5), (9,4), (16,8), (4,2), (19,10), (1,1), (14,7), (6,3), (12,6), (8,4), (10,5), (17,9), (3,2), (20,11), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_40
+    Gap21Chain07.valid_40.1 Gap21Chain07.valid_40.2
 
 private theorem interval_41 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2901/170) (1787/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,7), (18,9), (5,2), (13,6), (7,3), (11,5), (2,1), (9,4), (16,8), (19,10), (4,2), (14,7), (1,1), (6,3), (12,6), (20,11), (17,9), (8,4), (10,5), (3,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_41
+    Gap21Chain07.valid_41.1 Gap21Chain07.valid_41.2
 
 private theorem interval_42 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1787/102) (597/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,6), (5,2), (11,5), (7,3), (9,4), (16,8), (2,1), (19,10), (14,7), (4,2), (20,11), (17,9), (1,1), (12,6), (6,3), (10,5), (8,4), (15,8), (3,2), (18,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_42
+    Gap21Chain07.valid_42.1 Gap21Chain07.valid_42.2
 
 private theorem interval_43 : gapBoundOnBeta 53 (1/2) (192/17) 21 (597/34) (1849/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,6), (5,2), (11,5), (7,3), (9,4), (16,8), (19,10), (2,1), (14,7), (4,2), (20,11), (17,9), (1,1), (12,6), (6,3), (10,5), (8,4), (15,8), (3,2), (18,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_43
+    Gap21Chain07.valid_43.1 Gap21Chain07.valid_43.2
 
 private theorem interval_44 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1849/102) (1889/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,2), (19,10), (11,5), (16,8), (7,3), (9,4), (2,1), (14,7), (20,11), (17,9), (4,2), (12,6), (6,3), (10,5), (1,1), (8,4), (15,8), (18,10), (3,2), (13,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_44
+    Gap21Chain07.valid_44.1 Gap21Chain07.valid_44.2
 
 private theorem interval_45 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1889/102) (631/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,5), (5,2), (9,4), (7,3), (20,11), (14,7), (2,1), (17,9), (12,6), (4,2), (10,5), (6,3), (8,4), (15,8), (1,1), (18,10), (13,7), (3,2), (19,11), (16,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_45
+    Gap21Chain07.valid_45.1 Gap21Chain07.valid_45.2
 
 private theorem interval_46 : gapBoundOnBeta 53 (1/2) (192/17) 21 (631/34) (653/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,5), (5,2), (9,4), (7,3), (20,11), (14,7), (2,1), (17,9), (12,6), (4,2), (10,5), (6,3), (8,4), (15,8), (18,10), (1,1), (13,7), (3,2), (19,11), (16,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_46
+    Gap21Chain07.valid_46.1 Gap21Chain07.valid_46.2
 
 private theorem interval_47 : gapBoundOnBeta 53 (1/2) (192/17) 21 (653/34) (1991/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,3), (14,7), (17,9), (2,1), (12,6), (4,2), (18,10), (10,5), (15,8), (6,3), (8,4), (1,1), (13,7), (19,11), (16,9), (3,2), (11,6), (5,3), (9,5), (20,12), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_47
+    Gap21Chain07.valid_47.1 Gap21Chain07.valid_47.2
 
 private theorem interval_48 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1991/102) (665/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,9), (12,6), (2,1), (18,10), (15,8), (10,5), (4,2), (8,4), (6,3), (19,11), (13,7), (1,1), (16,9), (11,6), (3,2), (20,12), (9,5), (5,3), (7,4), (14,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_48
+    Gap21Chain07.valid_48.1 Gap21Chain07.valid_48.2
 
 private theorem interval_49 : gapBoundOnBeta 53 (1/2) (192/17) 21 (665/34) (11689/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(12,6), (2,1), (18,10), (15,8), (10,5), (4,2), (8,4), (6,3), (19,11), (13,7), (1,1), (16,9), (11,6), (3,2), (20,12), (9,5), (5,3), (7,4), (14,8), (17,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_49
+    Gap21Chain07.valid_49.1 Gap21Chain07.valid_49.2
 
 private theorem interval_50 : gapBoundOnBeta 53 (1/2) (192/17) 21 (11689/578) (13423/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(12,6), (18,10), (15,8), (2,1), (10,5), (4,2), (8,4), (19,11), (6,3), (13,7), (16,9), (20,12), (1,1), (11,6), (3,2), (17,10), (9,5), (14,8), (5,3), (7,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_50
+    Gap21Chain07.valid_50.1 Gap21Chain07.valid_50.2
 
 private theorem interval_51 : gapBoundOnBeta 53 (1/2) (192/17) 21 (13423/646) (717/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,5), (19,11), (2,1), (8,4), (4,2), (6,3), (13,7), (16,9), (20,12), (11,6), (1,1), (17,10), (14,8), (9,5), (3,2), (7,4), (5,3), (18,11), (12,7), (15,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_51
+    Gap21Chain07.valid_51.1 Gap21Chain07.valid_51.2
 
 private theorem interval_52 : gapBoundOnBeta 53 (1/2) (192/17) 21 (717/34) (2195/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,11), (10,5), (2,1), (8,4), (16,9), (13,7), (4,2), (20,12), (6,3), (11,6), (17,10), (14,8), (1,1), (9,5), (3,2), (7,4), (5,3), (18,11), (12,7), (15,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_52
+    Gap21Chain07.valid_52.1 Gap21Chain07.valid_52.2
 
 private theorem interval_53 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2195/102) (751/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,9), (20,12), (13,7), (8,4), (2,1), (6,3), (4,2), (17,10), (11,6), (14,8), (9,5), (1,1), (18,11), (7,4), (3,2), (5,3), (12,7), (15,9), (19,12), (10,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_53
+    Gap21Chain07.valid_53.1 Gap21Chain07.valid_53.2
 
 private theorem interval_54 : gapBoundOnBeta 53 (1/2) (192/17) 21 (751/34) (5445/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,4), (2,1), (6,3), (4,2), (17,10), (11,6), (14,8), (18,11), (9,5), (1,1), (7,4), (15,9), (12,7), (3,2), (19,12), (5,3), (10,6), (20,13), (16,10), (13,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_54
+    Gap21Chain07.valid_54.1 Gap21Chain07.valid_54.2
 
 private theorem interval_55 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5445/238) (785/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,3), (2,1), (14,8), (11,6), (4,2), (18,11), (9,5), (19,12), (15,9), (12,7), (7,4), (1,1), (20,13), (5,3), (3,2), (16,10), (10,6), (13,8), (17,11), (8,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_55
+    Gap21Chain07.valid_55.1 Gap21Chain07.valid_55.2
 
 private theorem interval_56 : gapBoundOnBeta 53 (1/2) (192/17) 21 (785/34) (15225/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,3), (14,8), (11,6), (2,1), (18,11), (4,2), (9,5), (19,12), (15,9), (12,7), (7,4), (20,13), (1,1), (5,3), (3,2), (16,10), (10,6), (13,8), (17,11), (8,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_56
+    Gap21Chain07.valid_56.1 Gap21Chain07.valid_56.2
 
 private theorem interval_57 : gapBoundOnBeta 53 (1/2) (192/17) 21 (15225/646) (10635/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,2), (2,1), (19,12), (15,9), (9,5), (12,7), (20,13), (7,4), (16,10), (5,3), (1,1), (3,2), (10,6), (13,8), (17,11), (8,5), (14,9), (18,12), (11,7), (6,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_57
+    Gap21Chain07.valid_57.1 Gap21Chain07.valid_57.2
 
 private theorem interval_58 : gapBoundOnBeta 53 (1/2) (192/17) 21 (10635/442) (819/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,2), (2,1), (15,9), (20,13), (9,5), (12,7), (16,10), (7,4), (5,3), (13,8), (10,6), (1,1), (3,2), (17,11), (8,5), (18,12), (14,9), (11,7), (6,4), (19,13), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_58
+    Gap21Chain07.valid_58.1 Gap21Chain07.valid_58.2
 
 private theorem interval_59 : gapBoundOnBeta 53 (1/2) (192/17) 21 (819/34) (15871/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,2), (2,1), (15,9), (20,13), (9,5), (12,7), (16,10), (7,4), (5,3), (13,8), (10,6), (1,1), (17,11), (3,2), (8,5), (18,12), (14,9), (11,7), (6,4), (19,13), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_59
+    Gap21Chain07.valid_59.1 Gap21Chain07.valid_59.2
 
 private theorem interval_60 : gapBoundOnBeta 53 (1/2) (192/17) 21 (15871/646) (11077/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(2,1), (9,5), (12,7), (16,10), (7,4), (13,8), (17,11), (10,6), (5,3), (3,2), (1,1), (18,12), (14,9), (8,5), (11,7), (19,13), (6,4), (15,10), (20,14), (4,3), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_60
+    Gap21Chain07.valid_60.1 Gap21Chain07.valid_60.2
 
 private theorem interval_61 : gapBoundOnBeta 53 (1/2) (192/17) 21 (11077/442) (853/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(2,1), (16,10), (7,4), (17,11), (13,8), (10,6), (5,3), (18,12), (3,2), (1,1), (14,9), (19,13), (8,5), (11,7), (20,14), (15,10), (6,4), (4,3), (12,8), (9,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_61
+    Gap21Chain07.valid_61.1 Gap21Chain07.valid_61.2
 
 private theorem interval_62 : gapBoundOnBeta 53 (1/2) (192/17) 21 (853/34) (13049/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,10), (2,1), (7,4), (17,11), (13,8), (10,6), (5,3), (18,12), (3,2), (1,1), (14,9), (19,13), (8,5), (11,7), (20,14), (15,10), (6,4), (4,3), (12,8), (9,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_62
+    Gap21Chain07.valid_62.1 Gap21Chain07.valid_62.2
 
 private theorem interval_63 : gapBoundOnBeta 53 (1/2) (192/17) 21 (13049/510) (11519/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,11), (13,8), (7,4), (10,6), (18,12), (5,3), (14,9), (19,13), (3,2), (1,1), (8,5), (11,7), (20,14), (15,10), (6,4), (12,8), (16,11), (9,6), (4,3), (2,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_63
+    Gap21Chain07.valid_63.1 Gap21Chain07.valid_63.2
 
 private theorem interval_64 : gapBoundOnBeta 53 (1/2) (192/17) 21 (11519/442) (887/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,8), (18,12), (7,4), (10,6), (19,13), (14,9), (5,3), (20,14), (3,2), (11,7), (8,5), (1,1), (15,10), (6,4), (16,11), (12,8), (9,6), (4,3), (17,12), (2,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_64
+    Gap21Chain07.valid_64.1 Gap21Chain07.valid_64.2
 
 private theorem interval_65 : gapBoundOnBeta 53 (1/2) (192/17) 21 (887/34) (15361/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,8), (18,12), (7,4), (10,6), (19,13), (14,9), (5,3), (20,14), (3,2), (11,7), (8,5), (15,10), (1,1), (6,4), (16,11), (12,8), (9,6), (4,3), (17,12), (2,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_65
+    Gap21Chain07.valid_65.1 Gap21Chain07.valid_65.2
 
 private theorem interval_66 : gapBoundOnBeta 53 (1/2) (192/17) 21 (15361/578) (11961/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,4), (10,6), (19,13), (14,9), (20,14), (5,3), (11,7), (15,10), (8,5), (3,2), (1,1), (16,11), (12,8), (6,4), (9,6), (17,12), (4,3), (13,9), (18,13), (2,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_66
+    Gap21Chain07.valid_66.1 Gap21Chain07.valid_66.2
 
 private theorem interval_67 : gapBoundOnBeta 53 (1/2) (192/17) 21 (11961/442) (13831/510) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(14,9), (20,14), (5,3), (15,10), (11,7), (8,5), (3,2), (16,11), (1,1), (12,8), (17,12), (6,4), (9,6), (18,13), (13,9), (4,3), (19,14), (2,2), (10,7), (7,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_67
+    Gap21Chain07.valid_67.1 Gap21Chain07.valid_67.2
 
 private theorem interval_68 : gapBoundOnBeta 53 (1/2) (192/17) 21 (13831/510) (15939/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,10), (5,3), (11,7), (8,5), (3,2), (16,11), (1,1), (12,8), (17,12), (6,4), (9,6), (18,13), (13,9), (4,3), (19,14), (2,2), (10,7), (7,5), (14,10), (20,15), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_68
+    Gap21Chain07.valid_68.1 Gap21Chain07.valid_68.2
 
 private theorem interval_69 : gapBoundOnBeta 53 (1/2) (192/17) 21 (15939/578) (12403/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,10), (11,7), (5,3), (8,5), (16,11), (3,2), (12,8), (17,12), (1,1), (6,4), (9,6), (18,13), (13,9), (19,14), (4,3), (20,15), (10,7), (14,10), (7,5), (2,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_69
+    Gap21Chain07.valid_69.1 Gap21Chain07.valid_69.2
 
 private theorem interval_70 : gapBoundOnBeta 53 (1/2) (192/17) 21 (12403/442) (1935/68) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,7), (16,11), (5,3), (8,5), (17,12), (12,8), (3,2), (18,13), (1,1), (9,6), (6,4), (13,9), (19,14), (20,15), (4,3), (14,10), (10,7), (7,5), (2,2), (15,11), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_70
+    Gap21Chain07.valid_70.1 Gap21Chain07.valid_70.2
 
 private theorem interval_71 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1935/68) (2963/102) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,3), (8,5), (17,12), (12,8), (18,13), (3,2), (19,14), (9,6), (13,9), (6,4), (1,1), (20,15), (14,10), (10,7), (4,3), (7,5), (15,11), (2,2), (11,8), (16,12), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_71
+    Gap21Chain07.valid_71.1 Gap21Chain07.valid_71.2
 
 private theorem interval_72 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2963/102) (17095/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,5), (5,3), (12,8), (18,13), (19,14), (20,15), (3,2), (13,9), (9,6), (6,4), (1,1), (14,10), (10,7), (15,11), (4,3), (7,5), (16,12), (11,8), (2,2), (17,13), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_72
+    Gap21Chain07.valid_72.1 Gap21Chain07.valid_72.2
 
 private theorem interval_73 : gapBoundOnBeta 53 (1/2) (192/17) 21 (17095/578) (13287/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(20,15), (13,9), (9,6), (3,2), (6,4), (14,10), (1,1), (10,7), (15,11), (4,3), (7,5), (16,12), (11,8), (17,13), (2,2), (18,14), (8,6), (12,9), (5,4), (19,15), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_73
+    Gap21Chain07.valid_73.1 Gap21Chain07.valid_73.2
 
 private theorem interval_74 : gapBoundOnBeta 53 (1/2) (192/17) 21 (13287/442) (5211/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(13,9), (9,6), (14,10), (3,2), (6,4), (15,11), (10,7), (1,1), (16,12), (7,5), (4,3), (11,8), (17,13), (18,14), (19,15), (2,2), (12,9), (8,6), (20,16), (5,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_74
+    Gap21Chain07.valid_74.1 Gap21Chain07.valid_74.2
 
 private theorem interval_75 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5211/170) (13729/442) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(9,6), (14,10), (3,2), (6,4), (15,11), (10,7), (16,12), (1,1), (17,13), (7,5), (11,8), (18,14), (4,3), (19,15), (20,16), (12,9), (8,6), (2,2), (5,4), (13,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_75
+    Gap21Chain07.valid_75.1 Gap21Chain07.valid_75.2
 
 private theorem interval_76 : gapBoundOnBeta 53 (1/2) (192/17) 21 (13729/442) (5381/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,11), (6,4), (3,2), (10,7), (16,12), (17,13), (18,14), (1,1), (11,8), (7,5), (19,15), (4,3), (20,16), (12,9), (8,6), (13,10), (2,2), (5,4), (14,11), (9,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_76
+    Gap21Chain07.valid_76.1 Gap21Chain07.valid_76.2
 
 private theorem interval_77 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5381/170) (11995/374) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,12), (6,4), (10,7), (17,13), (3,2), (18,14), (19,15), (20,16), (11,8), (7,5), (1,1), (4,3), (12,9), (8,6), (13,10), (2,2), (5,4), (14,11), (9,7), (15,12), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_77
+    Gap21Chain07.valid_77.1 Gap21Chain07.valid_77.2
 
 private theorem interval_78 : gapBoundOnBeta 53 (1/2) (192/17) 21 (11995/374) (18897/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,7), (6,4), (18,14), (19,15), (3,2), (20,16), (11,8), (7,5), (12,9), (1,1), (4,3), (13,10), (8,6), (14,11), (5,4), (2,2), (9,7), (15,12), (16,13), (17,14), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_78
+    Gap21Chain07.valid_78.1 Gap21Chain07.valid_78.2
 
 private theorem interval_79 : gapBoundOnBeta 53 (1/2) (192/17) 21 (18897/578) (12369/374) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,2), (11,8), (7,5), (12,9), (1,1), (4,3), (13,10), (8,6), (14,11), (15,12), (5,4), (9,7), (16,13), (2,2), (17,14), (18,15), (19,16), (10,8), (20,17), (6,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_79
+    Gap21Chain07.valid_79.1 Gap21Chain07.valid_79.2
 
 private theorem interval_80 : gapBoundOnBeta 53 (1/2) (192/17) 21 (12369/374) (9185/272) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,2), (12,9), (7,5), (13,10), (4,3), (1,1), (8,6), (14,11), (15,12), (16,13), (9,7), (5,4), (17,14), (18,15), (2,2), (19,16), (20,17), (10,8), (6,5), (11,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_80
+    Gap21Chain07.valid_80.1 Gap21Chain07.valid_80.2
 
 private theorem interval_81 : gapBoundOnBeta 53 (1/2) (192/17) 21 (9185/272) (8199/238) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,2), (7,5), (13,10), (14,11), (8,6), (4,3), (15,12), (1,1), (16,13), (17,14), (18,15), (20,17), (19,16), (9,7), (5,4), (10,8), (2,2), (6,5), (11,9), (12,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_81
+    Gap21Chain07.valid_81.1 Gap21Chain07.valid_81.2
 
 private theorem interval_82 : gapBoundOnBeta 53 (1/2) (192/17) 21 (8199/238) (2391/68) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(14,11), (15,12), (16,13), (8,6), (17,14), (20,17), (18,15), (19,16), (4,3), (1,1), (9,7), (5,4), (10,8), (2,2), (11,9), (6,5), (12,10), (13,11), (3,3), (7,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_82
+    Gap21Chain07.valid_82.1 Gap21Chain07.valid_82.2
 
 private theorem interval_83 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2391/68) (20699/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(18,15), (8,6), (4,3), (9,7), (1,1), (10,8), (5,4), (11,9), (2,2), (6,5), (12,10), (13,11), (14,12), (7,6), (3,3), (15,13), (20,18), (16,14), (19,17), (17,15), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_83
+    Gap21Chain07.valid_83.1 Gap21Chain07.valid_83.2
 
 private theorem interval_84 : gapBoundOnBeta 53 (1/2) (192/17) 21 (20699/578) (6261/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,3), (9,7), (10,8), (1,1), (5,4), (11,9), (12,10), (6,5), (2,2), (13,11), (14,12), (20,18), (15,13), (19,17), (16,14), (18,16), (17,15), (7,6), (3,3), (8,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_84
+    Gap21Chain07.valid_84.1 Gap21Chain07.valid_84.2
 
 private theorem interval_85 : gapBoundOnBeta 53 (1/2) (192/17) 21 (6261/170) (2555/68) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,3), (10,8), (11,9), (5,4), (1,1), (12,10), (20,18), (13,11), (19,17), (14,12), (18,16), (15,13), (17,15), (16,14), (6,5), (2,2), (7,6), (3,3), (8,7), (9,8), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_85
+    Gap21Chain07.valid_85.1 Gap21Chain07.valid_85.2
 
 private theorem interval_86 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2555/68) (650/17) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(4,3), (20,18), (11,9), (19,17), (12,10), (18,16), (13,11), (5,4), (17,15), (14,12), (16,14), (15,13), (1,1), (6,5), (2,2), (7,6), (8,7), (3,3), (9,8), (10,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_86
+    Gap21Chain07.valid_86.1 Gap21Chain07.valid_86.2
 
 private theorem interval_87 : gapBoundOnBeta 53 (1/2) (192/17) 21 (650/17) (6601/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,15), (13,11), (16,14), (14,12), (15,13), (5,4), (1,1), (6,5), (7,6), (2,2), (8,7), (9,8), (3,3), (20,19), (10,9), (19,18), (11,10), (18,17), (4,4), (12,11), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_87
+    Gap21Chain07.valid_87.1 Gap21Chain07.valid_87.2
 
 private theorem interval_88 : gapBoundOnBeta 53 (1/2) (192/17) 21 (6601/170) (10715/272) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,4), (1,1), (6,5), (7,6), (2,2), (8,7), (20,19), (9,8), (19,18), (3,3), (10,9), (18,17), (11,10), (17,16), (12,11), (16,15), (13,12), (15,14), (14,13), (4,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_88
+    Gap21Chain07.valid_88.1 Gap21Chain07.valid_88.2
 
 private theorem interval_89 : gapBoundOnBeta 53 (1/2) (192/17) 21 (10715/272) (6771/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,4), (6,5), (1,1), (7,6), (20,19), (8,7), (19,18), (2,2), (9,8), (18,17), (10,9), (17,16), (11,10), (3,3), (16,15), (12,11), (15,14), (13,12), (14,13), (4,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_89
+    Gap21Chain07.valid_89.1 Gap21Chain07.valid_89.2
 
 private theorem interval_90 : gapBoundOnBeta 53 (1/2) (192/17) 21 (6771/170) (26037/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,4), (6,5), (20,19), (1,1), (7,6), (19,18), (8,7), (18,17), (2,2), (9,8), (17,16), (10,9), (16,15), (11,10), (15,14), (12,11), (14,13), (13,12), (3,3), (4,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_90
+    Gap21Chain07.valid_90.1 Gap21Chain07.valid_90.2
 
 private theorem interval_91 : gapBoundOnBeta 53 (1/2) (192/17) 21 (26037/646) (4856/119) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(20,19), (6,5), (19,18), (7,6), (1,1), (18,17), (8,7), (17,16), (9,8), (16,15), (2,2), (10,9), (15,14), (11,10), (14,13), (12,11), (13,12), (3,3), (4,4), (5,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_91
+    Gap21Chain07.valid_91.1 Gap21Chain07.valid_91.2
 
 private theorem interval_92 : gapBoundOnBeta 53 (1/2) (192/17) 21 (4856/119) (7013/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(6,5), (18,17), (7,6), (17,16), (1,1), (8,7), (16,15), (9,8), (15,14), (10,9), (14,13), (11,10), (13,12), (12,11), (2,2), (3,3), (4,4), (20,20), (5,5), (19,19), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_92
+    Gap21Chain07.valid_92.1 Gap21Chain07.valid_92.2
 
 private theorem interval_93 : gapBoundOnBeta 53 (1/2) (192/17) 21 (7013/170) (709/17) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,16), (7,6), (16,15), (8,7), (15,14), (1,1), (9,8), (14,13), (10,9), (13,12), (11,10), (12,11), (2,2), (3,3), (20,20), (4,4), (19,19), (5,5), (18,18), (6,6), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_93
+    Gap21Chain07.valid_93.1 Gap21Chain07.valid_93.2
 
 private theorem interval_94 : gapBoundOnBeta 53 (1/2) (192/17) 21 (709/17) (24371/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,6), (15,14), (8,7), (14,13), (9,8), (13,12), (10,9), (12,11), (11,10), (1,1), (2,2), (20,20), (3,3), (19,19), (4,4), (18,18), (5,5), (17,17), (6,6), (16,16), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_94
+    Gap21Chain07.valid_94.1 Gap21Chain07.valid_94.2
 
 private theorem interval_95 : gapBoundOnBeta 53 (1/2) (192/17) 21 (24371/578) (2174/51) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(14,13), (8,7), (13,12), (9,8), (12,11), (10,9), (11,10), (1,1), (20,20), (2,2), (19,19), (3,3), (18,18), (4,4), (17,17), (5,5), (16,16), (6,6), (15,15), (7,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_95
+    Gap21Chain07.valid_95.1 Gap21Chain07.valid_95.2
 
 private theorem interval_96 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2174/51) (27839/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,10), (10,9), (20,20), (1,1), (19,19), (2,2), (18,18), (3,3), (17,17), (4,4), (16,16), (5,5), (15,15), (6,6), (14,14), (7,7), (13,13), (8,8), (12,12), (9,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_96
+    Gap21Chain07.valid_96.1 Gap21Chain07.valid_96.2
 
 private theorem interval_97 : gapBoundOnBeta 53 (1/2) (192/17) 21 (27839/646) (3703/85) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,19), (1,1), (18,18), (2,2), (17,17), (3,3), (16,16), (4,4), (15,15), (5,5), (14,14), (6,6), (13,13), (7,7), (12,12), (8,8), (11,11), (9,9), (10,10), (20,21), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_97
+    Gap21Chain07.valid_97.1 Gap21Chain07.valid_97.2
 
 private theorem interval_98 : gapBoundOnBeta 53 (1/2) (192/17) 21 (3703/85) (28485/646) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(18,18), (1,1), (17,17), (2,2), (16,16), (3,3), (15,15), (4,4), (14,14), (5,5), (13,13), (6,6), (12,12), (7,7), (20,21), (11,11), (8,8), (10,10), (9,9), (19,20), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_98
+    Gap21Chain07.valid_98.1 Gap21Chain07.valid_98.2
 
 private theorem interval_99 : gapBoundOnBeta 53 (1/2) (192/17) 21 (28485/646) (2276/51) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(17,17), (1,1), (16,16), (2,2), (15,15), (3,3), (14,14), (4,4), (20,21), (13,13), (5,5), (12,12), (6,6), (11,11), (7,7), (10,10), (8,8), (9,9), (19,20), (18,19), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_99
+    Gap21Chain07.valid_99.1 Gap21Chain07.valid_99.2
 
 private theorem interval_100 : gapBoundOnBeta 53 (1/2) (192/17) 21 (2276/51) (26105/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(16,16), (1,1), (15,15), (2,2), (14,14), (20,21), (3,3), (13,13), (4,4), (12,12), (5,5), (19,20), (11,11), (6,6), (10,10), (7,7), (9,9), (8,8), (18,19), (17,18), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_100
+    Gap21Chain07.valid_100.1 Gap21Chain07.valid_100.2
 
 private theorem interval_101 : gapBoundOnBeta 53 (1/2) (192/17) 21 (26105/578) (777/17) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,15), (1,1), (20,21), (14,14), (2,2), (13,13), (3,3), (19,20), (12,12), (4,4), (11,11), (5,5), (10,10), (6,6), (9,9), (7,7), (8,8), (18,19), (17,18), (16,17), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_101
+    Gap21Chain07.valid_101.1 Gap21Chain07.valid_101.2
 
 private theorem interval_102 : gapBoundOnBeta 53 (1/2) (192/17) 21 (777/17) (15713/340) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(14,14), (1,1), (13,13), (19,20), (2,2), (12,12), (3,3), (11,11), (4,4), (18,19), (10,10), (5,5), (9,9), (6,6), (8,8), (7,7), (17,18), (16,17), (15,16), (20,22), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_102
+    Gap21Chain07.valid_102.1 Gap21Chain07.valid_102.2
 
 private theorem interval_103 : gapBoundOnBeta 53 (1/2) (192/17) 21 (15713/340) (5570/119) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,20), (13,13), (1,1), (12,12), (2,2), (18,19), (11,11), (3,3), (10,10), (4,4), (9,9), (5,5), (8,8), (6,6), (7,7), (17,18), (16,17), (20,22), (15,16), (14,15), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_103
+    Gap21Chain07.valid_103.1 Gap21Chain07.valid_103.2
 
 private theorem interval_104 : gapBoundOnBeta 53 (1/2) (192/17) 21 (5570/119) (27329/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(12,12), (18,19), (1,1), (11,11), (2,2), (10,10), (17,18), (3,3), (9,9), (4,4), (8,8), (5,5), (7,7), (6,6), (16,17), (20,22), (15,16), (14,15), (19,21), (13,14), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_104
+    Gap21Chain07.valid_104.1 Gap21Chain07.valid_104.2
 
 private theorem interval_105 : gapBoundOnBeta 53 (1/2) (192/17) 21 (27329/578) (815/17) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(11,11), (1,1), (17,18), (10,10), (2,2), (9,9), (3,3), (8,8), (4,4), (7,7), (5,5), (6,6), (16,17), (20,22), (15,16), (19,21), (14,15), (13,14), (18,20), (12,13), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_105
+    Gap21Chain07.valid_105.1 Gap21Chain07.valid_105.2
 
 private theorem interval_106 : gapBoundOnBeta 53 (1/2) (192/17) 21 (815/17) (7423/153) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(10,10), (1,1), (9,9), (16,17), (20,22), (2,2), (8,8), (3,3), (7,7), (4,4), (6,6), (5,5), (15,16), (19,21), (14,15), (13,14), (18,20), (12,13), (17,19), (11,12), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_106
+    Gap21Chain07.valid_106.1 Gap21Chain07.valid_106.2
 
 private theorem interval_107 : gapBoundOnBeta 53 (1/2) (192/17) 21 (7423/153) (8391/170) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(8,8), (1,1), (7,7), (2,2), (15,16), (6,6), (3,3), (5,5), (4,4), (19,21), (14,15), (18,20), (13,14), (12,13), (17,19), (11,12), (10,11), (20,23), (16,18), (9,10), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_107
+    Gap21Chain07.valid_107.1 Gap21Chain07.valid_107.2
 
 private theorem interval_108 : gapBoundOnBeta 53 (1/2) (192/17) 21 (8391/170) (18829/374) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(7,7), (1,1), (6,6), (2,2), (5,5), (14,15), (3,3), (4,4), (18,20), (13,14), (17,19), (12,13), (20,23), (11,12), (16,18), (10,11), (9,10), (19,22), (15,17), (8,9), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_108
+    Gap21Chain07.valid_108.1 Gap21Chain07.valid_108.2
 
 private theorem interval_109 : gapBoundOnBeta 53 (1/2) (192/17) 21 (18829/374) (19203/374) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(5,5), (1,1), (4,4), (13,14), (2,2), (3,3), (17,19), (20,23), (12,13), (16,18), (11,12), (19,22), (10,11), (15,17), (9,10), (8,9), (18,21), (14,16), (7,8), (6,7), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_109
+    Gap21Chain07.valid_109.1 Gap21Chain07.valid_109.2
 
 private theorem interval_110 : gapBoundOnBeta 53 (1/2) (192/17) 21 (19203/374) (1763/34) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(3,3), (12,13), (1,1), (2,2), (16,18), (19,22), (11,12), (15,17), (10,11), (18,21), (9,10), (14,16), (8,9), (7,8), (17,20), (13,15), (6,7), (20,24), (5,6), (4,5), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_110
+    Gap21Chain07.valid_110.1 Gap21Chain07.valid_110.2
 
 private theorem interval_111 : gapBoundOnBeta 53 (1/2) (192/17) 21 (1763/34) (30355/578) :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(19,22), (2,2), (1,1), (11,12), (15,17), (10,11), (18,21), (9,10), (14,16), (8,9), (17,20), (20,24), (13,15), (7,8), (6,7), (5,6), (12,14), (16,19), (4,5), (3,4), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_111
+    Gap21Chain07.valid_111.1 Gap21Chain07.valid_111.2
 
 private theorem interval_112 : gapBoundOnBeta 53 (1/2) (192/17) 21 (30355/578) 53 :=
-  gap_bound_of_chain (by decide) (by decide)
-    [(15,17), (18,21), (10,11), (14,16), (9,10), (20,24), (17,20), (8,9), (13,15), (7,8), (6,7), (16,19), (12,14), (19,23), (5,6), (4,5), (3,4), (11,13), (2,3), (1,2), (0,1)]
-    (by decide +kernel) (by decide +kernel)
+  gap_bound_of_chain (by decide) (by decide) Gap21Chain07.chain_112
+    Gap21Chain07.valid_112.1 Gap21Chain07.valid_112.2
 
 private theorem joined_0 : gapBoundOnBeta 53 (1/2) (192/17) 21 0 (277/238) := gap_beta_join interval_0 interval_1
 private theorem joined_1 : gapBoundOnBeta 53 (1/2) (192/17) 21 (277/238) (1217/510) := gap_beta_join interval_2 interval_3
