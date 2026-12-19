@@ -1,74 +1,23 @@
-import Mathlib.Data.Rat.Floor
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Tactic.FinCases
-import Gap21Row23
-
-structure GapDatum where
-  p : ℕ
-  s : ℕ
-  center : ℚ
-  gap : ℚ
-  deriving DecidableEq
-
-def twentyOneGapData : List GapDatum :=
-  [⟨23, 5, 1/5, 9/2⟩,
-   ⟨23, 5, 2/5, 203/45⟩,
-   ⟨48, 11, 4/5, 48/5⟩,
-   ⟨23, 5, 3/10, 97/20⟩,
-   ⟨44, 10, 13/2, 129/14⟩,
-   ⟨9, 2, 1/10, 2⟩,
-   ⟨14, 3, 1/5, 3⟩,
-   ⟨53, 13, 1/2, 192/17⟩,
-   ⟨39, 9, 19/2, 9⟩,
-   ⟨18, 4, 29/10, 4⟩,
-   ⟨47, 11, 15/2, 32/3⟩,
-   ⟨13, 3, 1/2, 3⟩,
-   ⟨42, 10, 1/2, 10⟩,
-   ⟨13, 3, 1/10, 3⟩,
-   ⟨17, 4, 2, 4⟩,
-   ⟨13, 3, 21/10, 14/5⟩,
-   ⟨25, 6, 2/5, 29/5⟩,
-   ⟨34, 8, 39/10, 278/35⟩,
-   ⟨5, 1, 2/23, 203/207⟩,
-   ⟨9, 2, 23/16, 2⟩,
-   ⟨33, 8, 23/4, 8⟩,
-   ⟨5, 1, 27/11, 75/77⟩]
-
-def rationalHit (a b p s : ℕ) (lo hi : ℚ) : Prop :=
-  let T := (p : ℚ)/2
-  ⌈((b : ℚ)*lo-(a : ℚ)*(T-s))/T⌉ ≤ ⌊((b : ℚ)*hi-(a : ℚ)*s)/T⌋
-
-instance (a b p s : ℕ) (lo hi : ℚ) : Decidable (rationalHit a b p s lo hi) := by
-  unfold rationalHit
-  infer_instance
-
-def GapDatum.radius (row : GapDatum) : ℚ := ((row.s : ℚ)-row.gap)/100
-
-def GapDatum.hit (row : GapDatum) (a b : ℕ) : Prop :=
-  rationalHit a b row.p row.s (row.center-row.radius) (row.center+row.radius)
-
-instance (row : GapDatum) (a b : ℕ) : Decidable (row.hit a b) := by
-  unfold GapDatum.hit
-  infer_instance
-
-def exceptional21 (a b : ℕ) : Prop :=
-  (a = 1 ∧ (b = 4 ∨ b = 9)) ∨ (a = 2 ∧ b = 15) ∨ (a = 3 ∧ b = 4)
-
-instance (a b : ℕ) : Decidable (exceptional21 a b) := by
-  unfold exceptional21
-  infer_instance
-
-def verifiesNumerator (a : ℕ) : Prop :=
-  ∀ b : Fin 510, 0 < a → 0 < b.val → a.Coprime b.val → 175*a+11*b.val < 5775 →
-    ¬ exceptional21 a b.val → twentyOneGapData.any (fun row => decide (row.hit a b.val)) = true
-
-instance (a : ℕ) : Decidable (verifiesNumerator a) := by
-  unfold verifiesNumerator
-  infer_instance
+import Coverage21Numerators32
 
 private theorem checkedNumerator (a : Fin 33) : verifiesNumerator a.val := by
-  fin_cases a <;> decide +kernel
+  by_cases h04 : a.val < 4
+  · exact Coverage21.verify00 a.val (Nat.zero_le _) h04
+  by_cases h08 : a.val < 8
+  · exact Coverage21.verify04 a.val (by omega) h08
+  by_cases h12 : a.val < 12
+  · exact Coverage21.verify08 a.val (by omega) h12
+  by_cases h16 : a.val < 16
+  · exact Coverage21.verify12 a.val (by omega) h16
+  by_cases h20 : a.val < 20
+  · exact Coverage21.verify16 a.val (by omega) h20
+  by_cases h24 : a.val < 24
+  · exact Coverage21.verify20 a.val (by omega) h24
+  by_cases h28 : a.val < 28
+  · exact Coverage21.verify24 a.val (by omega) h28
+  by_cases h32 : a.val < 32
+  · exact Coverage21.verify28 a.val (by omega) h32
+  exact Coverage21.verify32 a.val (by omega) a.isLt
 
 theorem coverage21 (a : Fin 33) (b : Fin 510)
     (ha : 0 < a.val) (hb : 0 < b.val) (hab : a.val.Coprime b.val)
